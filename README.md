@@ -28,32 +28,77 @@
 ## 目录结构（精简后）
 
 ```
-office-supply-system
-├── pom.xml                                     Maven 配置（war 打包）
-├── sql/office_supply.sql                       建库建表 + 初始化数据
-├── sql/fix_login_status.sql                    已有库的账号修复脚本（可选）
-└── src/main
-    ├── java/com/office
-    │   ├── entity/                             实体类（与数据表对应）
-    │   ├── util/                               DBUtil、MD5Util、PageUtil、UUIDUtil、Constants、ResultInfo、IpUtil、RequestContext
-    │   ├── dao/                                BaseDao + 各表 DAO（SQL 全部在此层）
-    │   ├── service/                            ApplyService、PurchaseService、StockService、UserService、LogService
-    │   ├── servlet/                            BaseServlet、LoginServlet、LogoutServlet、IndexServlet、
-    │   │                                       PurchaseServlet、StockServlet、ApplyServlet、AuditServlet
-    │   └── filter/                             EncodingFilter、LoginFilter、PermissionFilter
-    ├── resources/druid.properties              Druid 连接池配置
-    └── webapp
-        ├── login.jsp                           登录页
-        ├── index.jsp                           主框架（顶部导航 + 四模块菜单 + iframe）
-        ├── welcome.jsp                          首页看板
-        ├── noPermission.jsp                     无权限提示页
-        ├── css/style.css                        全站唯一样式（商务蓝主题）
-        ├── common/                              taglib.jsp、page.jsp、message.jsp
-        ├── purchase/                            purchaseList.jsp、purchaseForm.jsp、purchaseDetail.jsp
-        ├── stock/                               stockList.jsp、inboundForm.jsp
-        ├── apply/                               applyList.jsp、applyForm.jsp、applyDetail.jsp
-        ├── audit/                               auditList.jsp、auditDetail.jsp
-        └── WEB-INF/web.xml                      欢迎页、错误页、会话超时
+final assignment/
+├── AI_LOG.md
+├── README.md
+├── build.bat
+├── pom.xml
+├── docs/
+│   └── requirements.md
+├── sql/
+│   ├── office_supply.sql
+│   └── fix_login_status.sql
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   ├── HelloServlet.java
+│   │   │   └── com/office/
+│   │   │       ├── dao/
+│   │   │       ├── entity/
+│   │   │       ├── filter/
+│   │   │       ├── service/
+│   │   │       ├── servlet/
+│   │   │       └── util/
+│   │   ├── resources/
+│   │   │   └── druid.properties
+│   │   └── webapp/
+│   │       ├── index.jsp
+│   │       ├── login.jsp
+│   │       ├── noPermission.jsp
+│   │       ├── common/
+│   │       │   ├── message.jsp
+│   │       │   ├── nav.jsp
+│   │       │   ├── page.jsp
+│   │       │   └── taglib.jsp
+│   │       ├── css/
+│   │       │   └── style.css
+│   │       └── WEB-INF/
+│   │           ├── web.xml
+│   │           ├── error/
+│   │           │   ├── 404.jsp
+│   │           │   └── 500.jsp
+│   │           └── views/
+│   │               ├── welcome.jsp
+│   │               ├── apply/
+│   │               │   ├── applyDetail.jsp
+│   │               │   ├── applyForm.jsp
+│   │               │   └── applyList.jsp
+│   │               ├── audit/
+│   │               │   ├── auditDetail.jsp
+│   │               │   └── auditList.jsp
+│   │               ├── purchase/
+│   │               │   ├── purchaseDetail.jsp
+│   │               │   ├── purchaseForm.jsp
+│   │               │   └── purchaseList.jsp
+│   │               └── stock/
+│   │                   ├── inboundForm.jsp
+│   │                   └── stockList.jsp
+│   └── test/
+│       └── java/
+│           └── com/office/
+│               ├── service/
+│               │   └── LoginTest.java
+│               └── util/
+│                   └── UtilTest.java
+└── 赵秋月24110741044实验1.docx
+    赵秋月24110741044实验2.docx
+    赵秋月24110741044实验3.docx
+    赵秋月24110741044实验4.docx
+    赵秋月24110741044实验5.docx
+    赵秋月24110741044实验6.docx
+    赵秋月24110741044实验7.docx
+    赵秋月24110741044实验8.docx
+
 ```
 
 ## 已删除的模块（相比完整版）
